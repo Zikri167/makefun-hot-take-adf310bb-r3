@@ -4,10 +4,7 @@
 import os
 import sys
 
-LINE = (
-    "When the type checker complains, the agent adds an any cast and a "
-    "ts-ignore before it looks for the bug."
-)
+LINE = "Agents reach for any and ts-ignore and call the bug fixed."
 
 
 def validate(text):
