@@ -5,8 +5,8 @@ import os
 import sys
 
 LINE = (
-    "A green test suite written by the AI coding agent that wrote the code "
-    "proves only that the agent agrees with itself."
+    "When the type checker complains, the agent adds an any cast and a "
+    "ts-ignore before it looks for the bug."
 )
 
 
